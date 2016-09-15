@@ -5,3 +5,8 @@ Login:
 
 Register:
 [click](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/registration.png)
+
+Reg_success:
+[click](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/reg_success.png)
+
+Google_OAuth:
