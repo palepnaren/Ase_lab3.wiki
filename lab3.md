@@ -21,3 +21,4 @@ Alcamey:
 Below are the jslint screent shorts for my java script.
 [for_login](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/jslint_login.png)
 [for_reg](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/jslint_register.png)
+[for_home](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/jslint_home.png)
