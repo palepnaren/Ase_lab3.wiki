@@ -11,3 +11,8 @@ Reg_success:
 
 Google_OAuth:
 [click](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/google_sigin.png)
+
+Foursquare:
+[click](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/mash_up.png)
+
+Alcamey:
