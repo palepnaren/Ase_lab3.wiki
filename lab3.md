@@ -17,3 +17,6 @@ Foursquare:
 
 Alcamey:
 [click](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/alcamey.png)
+
+Below are the jslint screent shorts for my java script.
+
