@@ -31,3 +31,5 @@ Below are the jslint screen shorts for my java script.
 The following are the wireframes.
 
 ![Login wire frame](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/Login1.png)
+
+![signup wire frame](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/Singup.png)
