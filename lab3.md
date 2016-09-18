@@ -32,6 +32,6 @@ The following are the wireframes.
 
 ![Login wire frame](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/Login1.png)
 
-![signup wire frame](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/Singup.png)
+
 
 ![Mash up wire frame](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/FourSquare%2BAlchemy.png)
