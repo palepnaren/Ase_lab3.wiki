@@ -26,3 +26,7 @@ Below are the jslint screen shorts for my java script.
 ![for-home](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/jslint_home.png)
 
 ![for-route](https://github.com/palepnaren/Ase_lab3/blob/master/Documentation/jslint_route.png)
+
+
+The following are the wireframes.
+
